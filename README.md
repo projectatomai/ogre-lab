@@ -270,7 +270,7 @@ The script automatically finds the most recent training run and copies the expor
 
 ### Step 3: Test with Isaac Sim or Real Robot
 
-See the **[ogre-slam README](https://github.com/protomota/ogre-slam#using-the-trained-rl-policy)** for instructions on testing the deployed policy with:
+See the **[ogre-slam README](https://github.com/projectatomai/ogre-slam#using-the-trained-rl-policy)** for instructions on testing the deployed policy with:
 - Isaac Sim simulation
 - Real robot hardware
 - Nav2 integration
@@ -406,7 +406,7 @@ Robot SPINS instead of going forward ✗
 
 The trained policy is deployed using the `ogre_policy_controller` ROS2 package in **ogre-slam**.
 
-See the [ogre-slam README](https://github.com/protomota/ogre-slam#using-the-trained-rl-policy) for deployment instructions.
+See the [ogre-slam README](https://github.com/projectatomai/ogre-slam#using-the-trained-rl-policy) for deployment instructions.
 
 ## File Structure
 
@@ -590,7 +590,7 @@ This repository is part of the **Project Ogre** ecosystem for mecanum drive robo
 | Repository | Purpose | Key Contents |
 |------------|---------|--------------|
 | **ogre-lab** (this repo) | RL policy training | Isaac Lab environment, trained models, ROS2 policy controller |
-| **[ogre-slam](https://github.com/protomota/ogre-slam)** | SLAM & Navigation | ROS2 package, Nav2 config, robot USD models, sensor drivers |
+| **[ogre-slam](https://github.com/projectatomai/ogre-slam)** | SLAM & Navigation | ROS2 package, Nav2 config, robot USD models, sensor drivers |
 
 ### How They Work Together
 
